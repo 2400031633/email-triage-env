@@ -1,0 +1,22 @@
+[
+  {"id": 1, "subject": "Win a free iPhone!!!", "body": "Click here to claim prize", "label": "spam"},
+  {"id": 2, "subject": "Meeting at 10 AM", "body": "Project discussion", "label": "work"},
+  {"id": 3, "subject": "Dinner tonight?", "body": "Let's meet at 8", "label": "personal"},
+  {"id": 4, "subject": "Limited offer just for you", "body": "Buy now and save big", "label": "spam"},
+  {"id": 5, "subject": "Project deadline reminder", "body": "Submit report by tonight", "label": "work"},
+  {"id": 6, "subject": "Happy Birthday!", "body": "Wishing you a great year ahead", "label": "personal"},
+  {"id": 7, "subject": "Earn money quickly", "body": "No work needed, click here", "label": "spam"},
+  {"id": 8, "subject": "Team meeting update", "body": "Rescheduled to 3 PM", "label": "work"},
+  {"id": 9, "subject": "Weekend trip?", "body": "Shall we go hiking?", "label": "personal"},
+  {"id": 10, "subject": "Congratulations! You won", "body": "Claim your reward now", "label": "spam"},
+  {"id": 11, "subject": "Client feedback", "body": "Please review the attached file", "label": "work"},
+  {"id": 12, "subject": "Movie night", "body": "Let's watch a movie tonight", "label": "personal"},
+  {"id": 13, "subject": "Exclusive deal", "body": "50% off on all products", "label": "spam"},
+  {"id": 14, "subject": "Code review needed", "body": "Check the latest commit", "label": "work"},
+  {"id": 15, "subject": "Family dinner", "body": "Join us this Sunday", "label": "personal"},
+  {"id": 16, "subject": "Lottery winner", "body": "You have been selected", "label": "spam"},
+  {"id": 17, "subject": "Sprint planning", "body": "Meeting tomorrow morning", "label": "work"},
+  {"id": 18, "subject": "Catch up soon", "body": "Long time no see!", "label": "personal"},
+  {"id": 19, "subject": "Free vacation offer", "body": "Book now for free trip", "label": "spam"},
+  {"id": 20, "subject": "Performance review", "body": "Schedule your review meeting", "label": "work"}
+]
